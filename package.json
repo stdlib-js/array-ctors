@@ -48,6 +48,7 @@
     "@stdlib/array-int8": "^0.2.3",
     "@stdlib/array-uint16": "^0.2.3",
     "@stdlib/array-uint32": "^0.2.3",
+    "@stdlib/array-uint64": "github:stdlib-js/array-uint64#main",
     "@stdlib/array-uint8": "^0.2.3",
     "@stdlib/array-uint8c": "^0.2.3"
   },

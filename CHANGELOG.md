@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-11)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
 ### Features
 
+-   [`7b91828`](https://github.com/stdlib-js/stdlib/commit/7b9182870de3a3c797f24cf71fd148b658a800f9) - register `Uint64Array` in `array/ctors` [(#17057)](https://github.com/stdlib-js/stdlib/pull/17057)
 -   [`544e175`](https://github.com/stdlib-js/stdlib/commit/544e175ed420534e7c343b52b8360b2724c6219b) - add float16 datatype support in `array/ctors` [(#12703)](https://github.com/stdlib-js/stdlib/pull/12703)
 
 </section>
@@ -22,6 +23,7 @@
 
 <details>
 
+-   [`7b91828`](https://github.com/stdlib-js/stdlib/commit/7b9182870de3a3c797f24cf71fd148b658a800f9) - **feat:** register `Uint64Array` in `array/ctors` [(#17057)](https://github.com/stdlib-js/stdlib/pull/17057) _(by Abdul Kaium, Athan Reines)_
 -   [`9630dd7`](https://github.com/stdlib-js/stdlib/commit/9630dd78446c77a6fbd9c666ba1eb1e7d480b096) - **docs:** order `float16` before `float32` in data type lists [(#12735)](https://github.com/stdlib-js/stdlib/pull/12735) _(by Philipp Burckhardt)_
 -   [`544e175`](https://github.com/stdlib-js/stdlib/commit/544e175ed420534e7c343b52b8360b2724c6219b) - **feat:** add float16 datatype support in `array/ctors` [(#12703)](https://github.com/stdlib-js/stdlib/pull/12703) _(by Gururaj Gurram)_
 
@@ -35,8 +37,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Abdul Kaium
+-   Athan Reines
 -   Gururaj Gurram
 -   Philipp Burckhardt
 
